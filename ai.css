@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  scrollbar-width: thin;
+  scrollbar-color: aqua orange;
+}
+body {
+  background-color: rgb(190, 190, 244);
+  font-family: Arial, Helvetica, sans-serif;
+  /* display: flex; */
+  justify-content: center;
+  margin-left: 30px;
+}
+.heading {
+  text-align: center;
+}
+.profile {
+  /* align-items: flex-start;
+    position: relative; */
+  margin-left: 80%;
+  border-radius: 60%;
+  border: 8px solid #ff8c00;
+  box-sizing: border-box;
+}
+.bio {
+  font-size: 20px;
+}
+.aboutme {
+  color: green;
+  text-decoration: underline red;
+}
+.data {
+  font-weight: 600;
+}
+.goal {
+  color: gold;
+  text-decoration: underline limegreen;
+}
+.dream {
+  font-weight: 600;
+}
+.link {
+  color: orangered;
+}
+.refrence {
+  margin-top: 30%;
+}
