@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model Demo</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+            padding: 40px;
+        }
+        
+        .card {
+            width: 100%;
+            max-width: 300px;
+            background-color: white;
+            padding: 20px;
+            border: 3px dotted #2563eb;
+            margin: 20px;
+            border-radius: 12px;
+            /* We will add properties here */
+        }
+        
+        .card h3 {
+            margin: 0;
+        }
+        
+        .card p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h3>Box Model Demo</h3>
+        <p>This card demonstrates padding, border, and margin.</p>
+    </div>
+    
+    <div class="card">
+        <h3>Second Card</h3>
+        <p>Watch how margin creates space between cards.</p>
+    </div>
+</body>
+</html>

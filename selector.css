@@ -1,0 +1,37 @@
+*{ 
+    margin: 0;
+    padding: 0;
+}
+body{ 
+    background-color: rgb(52, 52, 177);
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 500;
+    display: block;
+}
+#main-title { 
+    background-color: gray;
+    color: whitesmoke;
+    text-shadow: 8px rgb(32, 18, 18);
+    text-decoration: underline;
+}
+.container{ 
+    box-sizing: border-box;
+    border-radius: 10px;
+    color: aqua;
+}
+.highlight{ 
+    font-style: italic;
+}
+.nav { 
+    color: gray;
+    background-color: yellow;
+
+}
+.nav :hover{
+    color: goldenrod;
+
+}
+p {
+    color: red !important;
+}
